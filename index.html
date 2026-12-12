@@ -3,163 +3,671 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="بازار تخصصی طلا برای آشنایی با طلای ۱۸ عیار، زنجیر و زیورآلات طلا، محاسبه مظنه، تبدیل عیار ۷۵۰ و ۷۴۰ و بررسی قیمت و پس‌انداز طلا.">
-<meta name="keywords" content="بازار طلا، قیمت طلا، طلای ۱۸ عیار، مظنه طلا، طلای ۷۵۰، طلای ۷۴۰، زنجیر طلا، خرید طلای نو، پس انداز طلا، ماشین حساب طلا">
+<meta name="description" content="بازار تخصصی طلا؛ قیمت طلا، مظنه، طلای ۱۸ عیار، زنجیر و زیورآلات، محاسبه‌گر و ابزارهای کاربردی بازار طلا.">
+<meta name="keywords" content="بازار طلا، قیمت طلا، طلای ۱۸ عیار، مظنه طلا، طلای ۷۵۰، طلای ۷۴۰، زنجیر طلا، ماشین حساب طلا">
 <meta name="author" content="پریسا طوسیانی">
 <meta name="theme-color" content="#15130f">
+
 <title>بازار طلا | قیمت، محاسبه‌گر و معرفی طلای نو</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-  .footer-contact {
-  text-align: right;
-  direction: rtl;
-  line-height: 2.2;
+:root{
+  --bg:#11110f;
+  --panel:#1b1a16;
+  --panel2:#222018;
+  --gold:#d8b66a;
+  --gold2:#a9823c;
+  --text:#f6f1e6;
+  --muted:#b9b1a1;
+  --line:#49402e;
 }
 
-.footer-contact h3 {
-  color: #d4af37;
-  margin-bottom: 12px;
-}
-
-.footer-contact a {
-  color: #fff;
-  text-decoration: none;
-  direction: ltr;
-  display: inline-block;
-}
-
-.footer-contact a:hover {
-  color: #d4af37;
-}
-:root{--bg:#11110f;--panel:#1b1a16;--panel2:#222018;--gold:#d8b66a;--gold2:#a9823c;--text:#f6f1e6;--muted:#b9b1a1;--line:#49402e;--cream:#f5f1e8}
 *{box-sizing:border-box}
+
 html{scroll-behavior:smooth}
-body{margin:0;font-family:Vazirmatn,Tahoma,sans-serif;background:#f4f1e9;color:#24221d}
+
+body{
+  margin:0;
+  font-family:Vazirmatn,Tahoma,sans-serif;
+  background:#f4f1e9;
+  color:#24221d;
+}
+
 a{text-decoration:none;color:inherit}
 button,input,select{font:inherit}
-.topbar{background:#0c0c0b;color:#c9c0ad;text-align:center;padding:8px 12px;font-size:11px}
-header{position:sticky;top:0;z-index:20;background:rgba(18,17,14,.97);color:var(--text);padding:14px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid #514329;backdrop-filter:blur(12px)}
-.logo{font-weight:800;font-size:23px;white-space:nowrap}
-.logo span{color:var(--gold)}
-nav{display:flex;gap:20px;align-items:center;font-size:12px;color:#e8dfce}
-nav a:hover{color:var(--gold)}
-.btn{border:0;border-radius:9px;padding:11px 18px;background:linear-gradient(135deg,#e6ca82,#a77c32);color:#1b170e;font-weight:800;cursor:pointer;display:inline-block}
-.btn.outline{background:transparent;border:1px solid var(--gold);color:var(--gold)}
-.hero{background:radial-gradient(circle at 80% 10%,#3b3020 0,#171611 38%,#10100e 75%);color:var(--text);padding:66px 6% 58px;position:relative;overflow:hidden}
-.hero:after{content:"";position:absolute;width:430px;height:430px;border:1px solid #8c713b55;border-radius:50%;left:-170px;top:-190px;box-shadow:0 0 0 35px #8c713b0c,0 0 0 70px #8c713b0a}
-.hero-grid{max-width:1200px;margin:auto;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;position:relative;z-index:1}
-.eyebrow{color:var(--gold);font-size:12px;letter-spacing:.5px}
-h1{font-size:clamp(32px,4vw,53px);line-height:1.65;margin:10px 0 14px}
-h1 span{color:var(--gold)}
-.hero p{color:#c9c1b3;line-height:2.2;font-size:14px;max-width:620px}
-.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-.hero-card{background:linear-gradient(145deg,#29261d,#171611);border:1px solid #8f7139;border-radius:18px;padding:25px;box-shadow:0 25px 65px #0007}
-.card-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.card-head h2{font-size:17px;color:var(--gold);margin:0}
-.badge{font-size:10px;border:1px solid #8b713e;color:#e4c77e;border-radius:30px;padding:5px 10px}
-.main-rate{padding:22px 0 18px;border-bottom:1px solid #ffffff20}
-.main-rate small{color:#bdb5a6}
-.main-rate strong{display:block;color:#f0d58f;font-size:clamp(25px,3vw,36px);margin-top:7px}
-.rate-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
-.rate-item{display:flex;justify-content:space-between;gap:10px;padding:14px 0;border-bottom:1px solid #ffffff18;font-size:12px}
-.rate-item b{color:#f2e4c1}
-.disclaimer{font-size:10px;color:#c4ad78;line-height:1.9;margin-top:13px}
-.section{max-width:1200px;margin:auto;padding:58px 5%}
-.section-head{margin-bottom:25px}
-.section-head .kicker{color:#a17a35;font-size:11px;font-weight:700}
-.section-head h2{font-size:26px;margin:5px 0 7px;color:#26231d}
-.section-head p{font-size:12px;color:#777064;line-height:2;margin:0}
-.light-panel{background:#fff;border:1px solid #e7dfcf;border-radius:17px;padding:25px;box-shadow:0 12px 35px #4a3b1b0a}
-.calcs{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.calc-card{background:#fff;border:1px solid #e7dfcf;border-radius:16px;padding:22px}
-.calc-card h3{margin:0 0 8px;font-size:16px;color:#3a3020}
-.calc-card>p{font-size:11px;color:#80796c;line-height:1.9;margin:0 0 18px}
-.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.field{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
-.field label{font-size:11px;color:#5d574d}
-.field input,.field select{width:100%;border:1px solid #ded6c7;border-radius:8px;padding:11px;background:#fcfbf8;outline:none;color:#27231c}
-.field input:focus,.field select:focus{border-color:#b18a45;box-shadow:0 0 0 3px #c8a35a20}
-.result{background:#f5f0e4;border:1px solid #e6d8b8;border-radius:10px;padding:13px;margin-top:8px}
-.result small{display:block;color:#766b57;font-size:10px}
-.result strong{display:block;color:#76551f;font-size:19px;margin-top:4px;overflow-wrap:anywhere}
-.result .subresult{font-size:11px;color:#655d50;line-height:1.9;margin-top:5px}
-.result.negative strong{color:#a23d32}
-.calc-note{font-size:10px;color:#8a8172;line-height:1.9;margin-top:12px}
-.market-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.market-tile{background:#1c1a15;color:#eee5d4;border:1px solid #5a4828;border-radius:14px;padding:19px}
-.market-tile span{font-size:11px;color:#c9b98f}
-.market-tile b{display:block;font-size:20px;color:var(--gold);margin:7px 0}
-.market-tile small{font-size:10px;color:#a69c88}
-.categories{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
-.category{background:#fff;border:1px solid #e8e0d2;border-radius:13px;padding:22px 8px;text-align:center;transition:.2s}
-.category:hover{transform:translateY(-4px);border-color:#c4a15c;box-shadow:0 10px 24px #59431a12}
-.category .ico{font-size:28px;color:#a77e36;display:block;margin-bottom:9px}
-.category b{font-size:11px}
-.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-.product{background:#fff;border:1px solid #e8e0d2;border-radius:13px;overflow:hidden}
-.product-art{height:155px;background:linear-gradient(145deg,#eee8da,#d9cfba);display:grid;place-items:center;font-size:60px;color:#a77d37}
-.product-info{padding:15px}
-.product-info h3{font-size:13px;margin:8px 0}
-.product-info p{font-size:11px;color:#777;line-height:1.8;margin:4px 0}
-.tag{display:inline-block;background:#f4ecd9;color:#8b682e;border-radius:20px;padding:4px 9px;font-size:9px}
-.article{display:grid;grid-template-columns:.9fr 1.1fr;overflow:hidden;border-radius:18px;background:#191812;color:#eee5d5;border:1px solid #6d552d}
-.article-cover{min-height:300px;background:radial-gradient(circle at 50% 45%,#a27b36 0,#4b391d 22%,#1b1913 65%);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
-.coin{width:190px;height:190px;border:7px double #e2c77e;border-radius:50%;display:grid;place-items:center;color:#f3d995;font-size:65px;box-shadow:0 0 45px #d0a64d55,inset 0 0 25px #d0a64d44;transform:rotate(-12deg)}
-.article-body{padding:30px}
-.article-body .kicker{color:var(--gold);font-size:11px}
-.article-body h2{font-size:22px;line-height:1.8}
-.article-body p{font-size:12px;line-height:2.2;color:#c5bdaf}
-.article-body h3{color:#e3c477;font-size:14px;margin-top:20px}
-.article-body ul{padding-right:18px;color:#c5bdaf;font-size:12px;line-height:2.2}
-.about{background:#171611;color:#eee7d9;border-radius:18px;padding:30px;border:1px solid #735a30}
-.about h2,.about h3{color:var(--gold)}
-.about p{font-size:12px;color:#d0c8b9;line-height:2.2}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
-.contact-number{direction:ltr;display:inline-block;color:#e6c879;font-weight:800;font-size:19px}
-.social-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}
-.social-links a{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-width:125px;padding:10px 13px;background:#28261f;border:1px solid #66512d;border-radius:10px;color:#fff;font-size:11px;transition:.2s}
-.social-links a:hover{background:#3a3325;transform:translateY(-2px)}
-.social-links img{display:block;width:24px!important;height:24px!important;max-width:24px!important;max-height:24px!important;object-fit:contain;flex:0 0 24px}
-.bale-icon{width:24px;height:24px;display:inline-flex;align-items:center;justify-content:center;background:#00a884;border-radius:7px;color:#fff;font-weight:800;flex:0 0 24px}
-.map-frame{width:100%;height:230px;border:0;border-radius:12px;margin-top:12px;filter:grayscale(.2)}
-footer{background:#0d0d0b;color:#c9c1b2;padding:35px 6% 18px}
-.footer-grid{max-width:1200px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:25px}
-footer h3{color:var(--gold);font-size:14px}
-footer p,footer a{font-size:11px;line-height:2.2;color:#aaa396;display:block}
-.copyright{max-width:1200px;margin:25px auto 0;border-top:1px solid #39352c;padding-top:15px;font-size:10px;color:#817b70}
-.disclosure{font-size:10px;color:#81796a;line-height:2;margin-top:14px}
-@media(max-width:850px){
-nav{display:none}
-.hero-grid,.article,.about-grid{grid-template-columns:1fr}
-.categories{grid-template-columns:repeat(3,1fr)}
-.product-grid{grid-template-columns:repeat(2,1fr)}
-.market-grid{grid-template-columns:1fr 1fr}
+
+.topbar{
+  background:#0c0c0b;
+  color:#c9c0ad;
+  text-align:center;
+  padding:8px 12px;
+  font-size:11px;
 }
+
+header{
+  position:sticky;
+  top:0;
+  z-index:20;
+  background:rgba(18,17,14,.97);
+  color:var(--text);
+  padding:14px 5%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  border-bottom:1px solid #514329;
+  backdrop-filter:blur(12px);
+}
+
+.logo{
+  font-weight:800;
+  font-size:23px;
+  white-space:nowrap;
+}
+
+.logo span{color:var(--gold)}
+
+nav{
+  display:flex;
+  gap:20px;
+  align-items:center;
+  font-size:12px;
+  color:#e8dfce;
+}
+
+nav a:hover{color:var(--gold)}
+
+.btn{
+  border:0;
+  border-radius:9px;
+  padding:11px 18px;
+  background:linear-gradient(135deg,#e6ca82,#a77c32);
+  color:#1b170e;
+  font-weight:800;
+  cursor:pointer;
+  display:inline-block;
+}
+
+.btn.outline{
+  background:transparent;
+  border:1px solid var(--gold);
+  color:var(--gold);
+}
+
+.hero{
+  background:radial-gradient(circle at 80% 10%,#3b3020 0,#171611 38%,#10100e 75%);
+  color:var(--text);
+  padding:66px 6% 58px;
+  position:relative;
+  overflow:hidden;
+}
+
+.hero:after{
+  content:"";
+  position:absolute;
+  width:430px;
+  height:430px;
+  border:1px solid #8c713b55;
+  border-radius:50%;
+  left:-170px;
+  top:-190px;
+  box-shadow:0 0 0 35px #8c713b0c,0 0 0 70px #8c713b0a;
+}
+
+.hero-grid{
+  max-width:1200px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:1.05fr .95fr;
+  gap:40px;
+  align-items:center;
+  position:relative;
+  z-index:1;
+}
+
+.eyebrow{
+  color:var(--gold);
+  font-size:12px;
+  letter-spacing:.5px;
+}
+
+h1{
+  font-size:clamp(32px,4vw,53px);
+  line-height:1.65;
+  margin:10px 0 14px;
+}
+
+h1 span{color:var(--gold)}
+
+.hero p{
+  color:#c9c1b3;
+  line-height:2.2;
+  font-size:14px;
+  max-width:620px;
+}
+
+.hero-actions{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:24px;
+}
+
+.hero-card{
+  background:linear-gradient(145deg,#29261d,#171611);
+  border:1px solid #8f7139;
+  border-radius:18px;
+  padding:25px;
+  box-shadow:0 25px 65px #0007;
+  min-width:0;
+}
+
+.card-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  margin-bottom:20px;
+}
+
+.card-head h2{
+  font-size:17px;
+  color:var(--gold);
+  margin:0;
+}
+
+.badge{
+  font-size:10px;
+  border:1px solid #8b713e;
+  color:#e4c77e;
+  border-radius:30px;
+  padding:5px 10px;
+}
+
+/* ویجت قیمت TGJU */
+.tgju-box{
+  width:100%;
+  min-height:180px;
+  overflow:hidden;
+  border-radius:10px;
+  background:#fff;
+}
+
+tgju{
+  display:block;
+  width:100%;
+}
+
+.price-disclaimer{
+  font-size:10px;
+  color:#c4ad78;
+  line-height:2;
+  margin-top:14px;
+}
+
+.clock-row{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  padding-top:13px;
+  margin-top:12px;
+  border-top:1px solid #ffffff20;
+  font-size:11px;
+  color:#c9c1b3;
+}
+
+.clock-row b{color:#f2e4c1}
+
+.section{
+  max-width:1200px;
+  margin:auto;
+  padding:58px 5%;
+}
+
+.section-head{margin-bottom:25px}
+
+.section-head .kicker{
+  color:#a17a35;
+  font-size:11px;
+  font-weight:700;
+}
+
+.section-head h2{
+  font-size:26px;
+  margin:5px 0 7px;
+  color:#26231d;
+}
+
+.section-head p{
+  font-size:12px;
+  color:#777064;
+  line-height:2;
+  margin:0;
+}
+
+.light-panel{
+  background:#fff;
+  border:1px solid #e7dfcf;
+  border-radius:17px;
+  padding:25px;
+  box-shadow:0 12px 35px #4a3b1b0a;
+}
+
+.calcs{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px;
+}
+
+.calc-card{
+  background:#fff;
+  border:1px solid #e7dfcf;
+  border-radius:16px;
+  padding:22px;
+}
+
+.calc-card h3{
+  margin:0 0 8px;
+  font-size:16px;
+  color:#3a3020;
+}
+
+.calc-card>p{
+  font-size:11px;
+  color:#80796c;
+  line-height:1.9;
+  margin:0 0 18px;
+}
+
+.field-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+
+.field{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  margin-bottom:12px;
+}
+
+.field label{
+  font-size:11px;
+  color:#5d574d;
+}
+
+.field input,.field select{
+  width:100%;
+  border:1px solid #ded6c7;
+  border-radius:8px;
+  padding:11px;
+  background:#fcfbf8;
+  outline:none;
+  color:#27231c;
+}
+
+.field input:focus,.field select:focus{
+  border-color:#b18a45;
+  box-shadow:0 0 0 3px #c8a35a20;
+}
+
+.result{
+  background:#f5f0e4;
+  border:1px solid #e6d8b8;
+  border-radius:10px;
+  padding:13px;
+  margin-top:8px;
+}
+
+.result small{
+  display:block;
+  color:#766b57;
+  font-size:10px;
+}
+
+.result strong{
+  display:block;
+  color:#76551f;
+  font-size:19px;
+  margin-top:4px;
+  overflow-wrap:anywhere;
+}
+
+.result .subresult{
+  font-size:11px;
+  color:#655d50;
+  line-height:1.9;
+  margin-top:5px;
+}
+
+.result.negative strong{color:#a23d32}
+
+.calc-note{
+  font-size:10px;
+  color:#8a8172;
+  line-height:1.9;
+  margin-top:12px;
+}
+
+.categories{
+  display:grid;
+  grid-template-columns:repeat(6,1fr);
+  gap:12px;
+}
+
+.category{
+  background:#fff;
+  border:1px solid #e8e0d2;
+  border-radius:13px;
+  padding:22px 8px;
+  text-align:center;
+  transition:.2s;
+}
+
+.category:hover{
+  transform:translateY(-4px);
+  border-color:#c4a15c;
+  box-shadow:0 10px 24px #59431a12;
+}
+
+.category .ico{
+  font-size:28px;
+  color:#a77e36;
+  display:block;
+  margin-bottom:9px;
+}
+
+.category b{font-size:11px}
+
+.product-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
+}
+
+.product{
+  background:#fff;
+  border:1px solid #e8e0d2;
+  border-radius:13px;
+  overflow:hidden;
+}
+
+.product-art{
+  height:155px;
+  background:linear-gradient(145deg,#eee8da,#d9cfba);
+  display:grid;
+  place-items:center;
+  font-size:60px;
+  color:#a77d37;
+}
+
+.product-info{padding:15px}
+
+.product-info h3{
+  font-size:13px;
+  margin:8px 0;
+}
+
+.product-info p{
+  font-size:11px;
+  color:#777;
+  line-height:1.8;
+  margin:4px 0;
+}
+
+.tag{
+  display:inline-block;
+  background:#f4ecd9;
+  color:#8b682e;
+  border-radius:20px;
+  padding:4px 9px;
+  font-size:9px;
+}
+
+.article{
+  display:grid;
+  grid-template-columns:.9fr 1.1fr;
+  overflow:hidden;
+  border-radius:18px;
+  background:#191812;
+  color:#eee5d5;
+  border:1px solid #6d552d;
+}
+
+.article-cover{
+  min-height:300px;
+  background:radial-gradient(circle at 50% 45%,#a27b36 0,#4b391d 22%,#1b1913 65%);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+  overflow:hidden;
+}
+
+.coin{
+  width:190px;
+  height:190px;
+  border:7px double #e2c77e;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  color:#f3d995;
+  font-size:65px;
+  box-shadow:0 0 45px #d0a64d55,inset 0 0 25px #d0a64d44;
+  transform:rotate(-12deg);
+}
+
+.article-body{padding:30px}
+
+.article-body .kicker{
+  color:var(--gold);
+  font-size:11px;
+}
+
+.article-body h2{
+  font-size:22px;
+  line-height:1.8;
+}
+
+.article-body p{
+  font-size:12px;
+  line-height:2.2;
+  color:#c5bdaf;
+}
+
+.article-body h3{
+  color:#e3c477;
+  font-size:14px;
+  margin-top:20px;
+}
+
+.article-body ul{
+  padding-right:18px;
+  color:#c5bdaf;
+  font-size:12px;
+  line-height:2.2;
+}
+
+.about{
+  background:#171611;
+  color:#eee7d9;
+  border-radius:18px;
+  padding:30px;
+  border:1px solid #735a30;
+}
+
+.about h2,.about h3{color:var(--gold)}
+
+.about p{
+  font-size:12px;
+  color:#d0c8b9;
+  line-height:2.2;
+}
+
+.about-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:25px;
+}
+
+.contact-number{
+  direction:ltr;
+  display:inline-block;
+  color:#e6c879;
+  font-weight:800;
+  font-size:19px;
+}
+
+.social-links{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-top:15px;
+}
+
+.social-links a{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  min-width:125px;
+  padding:10px 13px;
+  background:#28261f;
+  border:1px solid #66512d;
+  border-radius:10px;
+  color:#fff;
+  font-size:11px;
+  transition:.2s;
+}
+
+.social-links a:hover{
+  background:#3a3325;
+  transform:translateY(-2px);
+}
+
+.social-links img{
+  display:block;
+  width:24px;
+  height:24px;
+  object-fit:contain;
+  flex:0 0 24px;
+}
+
+.bale-icon{
+  width:24px;
+  height:24px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  background:#00a884;
+  border-radius:7px;
+  color:#fff;
+  font-weight:800;
+  flex:0 0 24px;
+}
+
+.map-frame{
+  width:100%;
+  height:230px;
+  border:0;
+  border-radius:12px;
+  margin-top:12px;
+  filter:grayscale(.2);
+}
+
+footer{
+  background:#0d0d0b;
+  color:#c9c1b2;
+  padding:35px 6% 18px;
+}
+
+.footer-grid{
+  max-width:1200px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr;
+  gap:25px;
+}
+
+footer h3{
+  color:var(--gold);
+  font-size:14px;
+}
+
+footer p,footer a{
+  font-size:11px;
+  line-height:2.2;
+  color:#aaa396;
+  display:block;
+}
+
+.footer-contact{
+  text-align:right;
+  direction:rtl;
+  line-height:2.2;
+}
+
+.footer-contact a{
+  direction:ltr;
+  display:inline-block;
+}
+
+.footer-contact a:hover{color:var(--gold)}
+
+.copyright{
+  max-width:1200px;
+  margin:25px auto 0;
+  border-top:1px solid #39352c;
+  padding-top:15px;
+  font-size:10px;
+  color:#817b70;
+}
+
+.disclosure{
+  font-size:10px;
+  color:#81796a;
+  line-height:2;
+  margin-top:14px;
+}
+
+@media(max-width:850px){
+  nav{display:none}
+  .hero-grid,.article,.about-grid{grid-template-columns:1fr}
+  .categories{grid-template-columns:repeat(3,1fr)}
+  .product-grid{grid-template-columns:repeat(2,1fr)}
+  .market-grid{grid-template-columns:1fr 1fr}
+}
+
 @media(max-width:560px){
-header{padding:12px 4%}
-.logo{font-size:19px}
-.hero{padding:45px 5%}
-.section{padding:42px 4%}
-.calcs{grid-template-columns:1fr}
-.field-grid{grid-template-columns:1fr 1fr}
-.categories{grid-template-columns:repeat(2,1fr)}
-.market-grid{grid-template-columns:1fr 1fr}
-.footer-grid{grid-template-columns:1fr}
-.article-body{padding:22px}
-.coin{width:150px;height:150px}
+  header{padding:12px 4%}
+  .logo{font-size:19px}
+  .hero{padding:45px 5%}
+  .section{padding:42px 4%}
+  .calcs{grid-template-columns:1fr}
+  .field-grid{grid-template-columns:1fr 1fr}
+  .categories{grid-template-columns:repeat(2,1fr)}
+  .market-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .article-body{padding:22px}
+  .coin{width:150px;height:150px}
 }
 </style>
 </head>
 
 <body>
 
-<div class="topbar">بازار طلا | اطلاعات و ابزارهای محاسبه برای علاقه‌مندان و فعالان بازار طلا</div>
+<div class="topbar">
+  بازار طلا | اطلاعات و ابزارهای محاسبه برای علاقه‌مندان و فعالان بازار طلا
+</div>
 
 <header>
   <a class="logo" href="#"><span>◆</span> بازار <span>طلا</span></a>
+
   <nav>
     <a href="#prices">تابلو قیمت</a>
     <a href="#calculators">ماشین‌حساب طلا</a>
@@ -167,6 +675,7 @@ header{padding:12px 4%}
     <a href="#article">مجله طلا</a>
     <a href="#about">درباره ما</a>
   </nav>
+
   <a class="btn" href="#contact">ارتباط با ما</a>
 </header>
 
@@ -174,70 +683,120 @@ header{padding:12px 4%}
 
 <section class="hero">
   <div class="hero-grid">
+
     <div>
       <div class="eyebrow">معرفی محصولات و ابزارهای بازار طلا</div>
-      <h1>ارزش طلا را <span>هوشمندانه‌تر</span> بررسی کنید</h1>
-      <p>از آشنایی با طلای نو و زیورآلات ۱۸ عیار تا محاسبه مظنه، تبدیل عیار و برآورد سود و زیان؛ ابزارهای کاربردی بازار طلا را در یک فضای ساده و منظم کنار هم قرار داده‌ایم.</p>
+
+      <h1>
+        ارزش طلا را <span>هوشمندانه‌تر</span> بررسی کنید
+      </h1>
+
+      <p>
+        از آشنایی با طلای نو و زیورآلات ۱۸ عیار تا محاسبه مظنه،
+        تبدیل عیار و برآورد سود و زیان؛ ابزارهای کاربردی بازار طلا
+        را در یک فضای ساده و منظم کنار هم قرار داده‌ایم.
+      </p>
+
       <div class="hero-actions">
         <a class="btn" href="#calculators">ورود به ماشین‌حساب‌ها</a>
         <a class="btn outline" href="#products">مشاهده دسته‌بندی‌ها</a>
       </div>
     </div>
 
+    <!-- تابلو قیمت زنده TGJU -->
     <div class="hero-card" id="prices">
+
       <div class="card-head">
-        <h2>تابلو قیمت طلا</h2>
-        <span class="badge" id="priceStatus">نسخه نمایشی</span>
+        <h2>تابلو قیمت طلا و بازار</h2>
+        <span class="badge">منبع: TGJU</span>
       </div>
-      <div class="main-rate">
-        <small>هر گرم طلای ۱۸ عیار / ۷۵۰</small>
-        <strong id="board18">—</strong>
+
+      <div class="tgju-box">
+
+        <tgju
+          type="market-overview"
+          items="137119,137123,137120,137121,137122"
+          columns="dot"
+          token="webservice">
+        </tgju>
+
       </div>
-      <div class="rate-grid">
-        <div class="rate-item"><span>مظنه یک مثقال</span><b id="boardMesghal">—</b></div>
-        <div class="rate-item"><span>طلای آب‌شده</span><b id="boardMelt">—</b></div>
-        <div class="rate-item"><span>سکه امامی</span><b id="boardCoin">—</b></div>
-        <div class="rate-item"><span>طلای ۷۴۰ محاسباتی</span><b id="board740">—</b></div>
+
+      <div class="price-disclaimer">
+        نرخ‌ها از ویجت بازار طلا و ارز TGJU دریافت می‌شوند.
+        واحد نمایش قیمت‌ها را مطابق اطلاعات خود ویجت بررسی کنید.
+        این تابلو برای اطلاع‌رسانی است و قیمت نهایی معامله باید
+        پیش از خرید یا فروش استعلام شود.
       </div>
-      <div class="disclaimer">قیمت‌های این تابلو در نسخه فعلی نمونه‌اند و نرخ زنده بازار نیستند. ساعت زیر، زمان فعلی تهران است و زمان به‌روزرسانی قیمت محسوب نمی‌شود.</div>
-      <div class="rate-item"><span>تاریخ و ساعت تهران</span><b id="clock">—</b></div>
+
+      <div class="clock-row">
+        <span>تاریخ و ساعت تهران</span>
+        <b id="clock">در حال بارگذاری...</b>
+      </div>
+
     </div>
+
   </div>
 </section>
 
+
+<!-- ماشین حساب ها -->
 <section class="section" id="calculators">
+
   <div class="section-head">
     <span class="kicker">ابزارهای محاسباتی</span>
     <h2>ماشین‌حساب تخصصی طلا</h2>
-    <p>مبالغ را به تومان وارد کنید. خروجی‌ها بر اساس داده‌هایی است که وارد می‌کنید و جایگزین استعلام نرخ و فاکتور رسمی نیستند.</p>
+    <p>
+      مبالغ را به تومان وارد کنید. خروجی‌ها بر اساس داده‌هایی است
+      که وارد می‌کنید و جایگزین استعلام نرخ و فاکتور رسمی نیستند.
+    </p>
   </div>
 
   <div class="calcs">
 
     <div class="calc-card">
       <h3>۱. تبدیل مظنه به گرم ۷۵۰ و ۷۴۰</h3>
-      <p>مظنه بازار ایران معمولاً قیمت یک مثقال طلای ۱۷ عیار است. برای برآورد گرم ۱۸ عیار از ضریب ۴٫۳۳۱۸ استفاده می‌شود.</p>
+
+      <p>
+        مظنه بازار ایران معمولاً قیمت یک مثقال طلای ۱۷ عیار است.
+        برای برآورد گرم ۱۸ عیار از ضریب ۴٫۳۳۱۸ استفاده می‌شود.
+      </p>
+
       <div class="field">
         <label for="mesghalInput">قیمت مظنه (تومان)</label>
         <input id="mesghalInput" type="number" min="0" placeholder="مثلاً ۳۱,۴۲۰,۰۰۰">
       </div>
+
       <button class="btn" onclick="calcMesghal()">محاسبه قیمت هر گرم</button>
+
       <div class="result">
         <small>قیمت محاسباتی هر گرم طلای ۷۵۰</small>
         <strong id="mesghal750">—</strong>
         <div class="subresult" id="mesghal740">قیمت ۷۴۰: —</div>
       </div>
-      <div class="calc-note">فرمول: مظنه ÷ ۴٫۳۳۱۸ = قیمت تقریبی هر گرم ۷۵۰. سپس قیمت ۷۴۰ از نسبت ۷۴۰ به ۷۵۰ محاسبه می‌شود.</div>
+
+      <div class="calc-note">
+        فرمول: مظنه ÷ ۴٫۳۳۱۸ = قیمت تقریبی هر گرم ۷۵۰.
+        سپس قیمت ۷۴۰ از نسبت ۷۴۰ به ۷۵۰ محاسبه می‌شود.
+      </div>
     </div>
+
 
     <div class="calc-card">
       <h3>۲. تبدیل عیار ۷۵۰ و ۷۴۰</h3>
-      <p>قیمت را برای یک گرم وارد کنید تا معادل آن با عیار دیگر بر اساس نسبت خلوص محاسبه شود.</p>
+
+      <p>
+        قیمت را برای یک گرم وارد کنید تا معادل آن با عیار دیگر
+        بر اساس نسبت خلوص محاسبه شود.
+      </p>
+
       <div class="field-grid">
+
         <div class="field">
           <label for="purityPrice">قیمت هر گرم (تومان)</label>
           <input id="purityPrice" type="number" min="0" placeholder="قیمت هر گرم">
         </div>
+
         <div class="field">
           <label for="purityFrom">عیار مبدا</label>
           <select id="purityFrom">
@@ -245,105 +804,188 @@ header{padding:12px 4%}
             <option value="740">۷۴۰</option>
           </select>
         </div>
+
       </div>
+
       <button class="btn" onclick="convertPurity()">تبدیل عیار</button>
+
       <div class="result">
         <small id="purityLabel">قیمت معادل</small>
         <strong id="purityResult">—</strong>
       </div>
-      <div class="calc-note">این تبدیل فقط نسبت عیار را محاسبه می‌کند؛ قیمت نهایی معامله ممکن است با توجه به شرایط بازار و مشخصات کالا متفاوت باشد.</div>
+
+      <div class="calc-note">
+        این تبدیل فقط نسبت عیار را محاسبه می‌کند؛ قیمت نهایی معامله
+        ممکن است با توجه به شرایط بازار و مشخصات کالا متفاوت باشد.
+      </div>
     </div>
+
 
     <div class="calc-card">
       <h3>۳. برآورد قیمت محصول طلا</h3>
-      <p>وزن، نرخ هر گرم، اجرت، سود و هزینه‌های دلخواه را وارد کنید. درصد مالیات را فقط مطابق مقررات و فاکتور معتبر تعیین کنید.</p>
+
+      <p>
+        وزن، نرخ هر گرم، اجرت، سود و هزینه‌های دلخواه را وارد کنید.
+        درصد مالیات را فقط مطابق مقررات و فاکتور معتبر تعیین کنید.
+      </p>
+
       <div class="field-grid">
+
         <div class="field">
           <label for="itemWeight">وزن (گرم)</label>
           <input id="itemWeight" type="number" min="0" step="0.001" placeholder="مثلاً ۵">
         </div>
+
         <div class="field">
           <label for="itemRate">قیمت هر گرم ۷۵۰ (تومان)</label>
           <input id="itemRate" type="number" min="0" placeholder="نرخ هر گرم">
         </div>
+
         <div class="field">
           <label for="wagePct">اجرت (درصد)</label>
           <input id="wagePct" type="number" min="0" step="0.01" value="0">
         </div>
+
         <div class="field">
           <label for="profitPct">سود فروشنده (درصد)</label>
           <input id="profitPct" type="number" min="0" step="0.01" value="0">
         </div>
+
         <div class="field">
           <label for="taxPct">مالیات قابل اعمال (درصد)</label>
           <input id="taxPct" type="number" min="0" step="0.01" value="0">
         </div>
+
         <div class="field">
           <label for="extras">هزینه متعلقات (تومان)</label>
           <input id="extras" type="number" min="0" value="0">
         </div>
+
       </div>
+
       <button class="btn" onclick="calcItem()">محاسبه برآورد</button>
+
       <div class="result">
         <small>جمع برآوردی</small>
         <strong id="itemTotal">—</strong>
-        <div class="subresult" id="itemBreakdown">جزئیات محاسبه اینجا نمایش داده می‌شود.</div>
+        <div class="subresult" id="itemBreakdown">
+          جزئیات محاسبه اینجا نمایش داده می‌شود.
+        </div>
       </div>
-      <div class="calc-note">این ابزار، ماشین‌حساب عمومی و قابل تنظیم است؛ مالیات و شیوه محاسبه نهایی را با مقررات روز و فاکتور فروشنده تطبیق دهید.</div>
+
+      <div class="calc-note">
+        این ابزار، ماشین‌حساب عمومی و قابل تنظیم است؛ مالیات و شیوه
+        محاسبه نهایی را با مقررات روز و فاکتور فروشنده تطبیق دهید.
+      </div>
     </div>
+
 
     <div class="calc-card">
       <h3>۴. محاسبه سود و زیان معامله</h3>
-      <p>مبلغ خرید و فروش کل معامله را وارد کنید. هزینه‌های جانبی را نیز برای رسیدن به نتیجه خالص در نظر بگیرید.</p>
+
+      <p>
+        مبلغ خرید و فروش کل معامله را وارد کنید.
+        هزینه‌های جانبی را نیز برای رسیدن به نتیجه خالص در نظر بگیرید.
+      </p>
+
       <div class="field-grid">
+
         <div class="field">
           <label for="buyAmount">مبلغ خرید (تومان)</label>
           <input id="buyAmount" type="number" min="0" placeholder="مبلغ کل خرید">
         </div>
+
         <div class="field">
           <label for="sellAmount">مبلغ فروش (تومان)</label>
           <input id="sellAmount" type="number" min="0" placeholder="مبلغ کل فروش">
         </div>
+
         <div class="field">
           <label for="tradeCosts">هزینه‌های جانبی (تومان)</label>
           <input id="tradeCosts" type="number" min="0" value="0">
         </div>
+
       </div>
+
       <button class="btn" onclick="calcProfit()">محاسبه سود یا زیان</button>
+
       <div class="result" id="profitBox">
         <small>نتیجه خالص معامله</small>
         <strong id="profitResult">—</strong>
-        <div class="subresult" id="profitDetails">مبلغ خرید، فروش و هزینه‌ها را وارد کنید.</div>
+        <div class="subresult" id="profitDetails">
+          مبلغ خرید، فروش و هزینه‌ها را وارد کنید.
+        </div>
       </div>
-      <div class="calc-note">نتیجه = مبلغ فروش − مبلغ خرید − هزینه‌های واردشده. این محاسبه ساده است و هزینه‌های دیگری که وارد نشده‌اند را در نظر نمی‌گیرد.</div>
+
+      <div class="calc-note">
+        نتیجه = مبلغ فروش − مبلغ خرید − هزینه‌های واردشده.
+        این محاسبه ساده است و هزینه‌های دیگری که وارد نشده‌اند را در نظر نمی‌گیرد.
+      </div>
     </div>
 
   </div>
 </section>
 
+
+<!-- دسته بندی ها -->
 <section class="section" style="padding-top:5px">
+
   <div class="section-head">
     <span class="kicker">نگاهی به بازار</span>
     <h2>دسته‌بندی‌های طلا</h2>
     <p>گروه‌های اصلی محصولات قابل معرفی در بازار تخصصی طلا.</p>
   </div>
+
   <div class="categories">
-    <div class="category"><span class="ico">◇</span><b>زنجیر طلا</b></div>
-    <div class="category"><span class="ico">♧</span><b>دستبند و النگو</b></div>
-    <div class="category"><span class="ico">✧</span><b>انگشتر</b></div>
-    <div class="category"><span class="ico">♢</span><b>پلاک و آویز</b></div>
-    <div class="category"><span class="ico">◈</span><b>طلای آب‌شده</b></div>
-    <div class="category"><span class="ico">◎</span><b>سکه و شمش</b></div>
+
+    <div class="category">
+      <span class="ico">◇</span>
+      <b>زنجیر طلا</b>
+    </div>
+
+    <div class="category">
+      <span class="ico">♧</span>
+      <b>دستبند و النگو</b>
+    </div>
+
+    <div class="category">
+      <span class="ico">✧</span>
+      <b>انگشتر</b>
+    </div>
+
+    <div class="category">
+      <span class="ico">♢</span>
+      <b>پلاک و آویز</b>
+    </div>
+
+    <div class="category">
+      <span class="ico">◈</span>
+      <b>طلای آب‌شده</b>
+    </div>
+
+    <div class="category">
+      <span class="ico">◎</span>
+      <b>سکه و شمش</b>
+    </div>
+
   </div>
 </section>
 
+
+<!-- محصولات -->
 <section class="section" id="products" style="padding-top:8px">
+
   <div class="section-head">
     <span class="kicker">ویترین نمونه</span>
     <h2>معرفی محصولات طلا</h2>
-    <p>این کارت‌ها نمونه چیدمان ویترین هستند؛ موجودی و قیمت محصول باید پیش از انتشار واقعی تأیید شود.</p>
+    <p>
+      این کارت‌ها نمونه چیدمان ویترین هستند؛ موجودی و قیمت محصول
+      باید پیش از انتشار واقعی تأیید شود.
+    </p>
   </div>
+
   <div class="product-grid">
+
     <article class="product">
       <div class="product-art">〰</div>
       <div class="product-info">
@@ -353,6 +995,7 @@ header{padding:12px 4%}
         <p>قیمت: پس از استعلام</p>
       </div>
     </article>
+
     <article class="product">
       <div class="product-art">♧</div>
       <div class="product-info">
@@ -362,6 +1005,7 @@ header{padding:12px 4%}
         <p>قیمت: پس از استعلام</p>
       </div>
     </article>
+
     <article class="product">
       <div class="product-art">✧</div>
       <div class="product-info">
@@ -371,6 +1015,7 @@ header{padding:12px 4%}
         <p>قیمت: پس از استعلام</p>
       </div>
     </article>
+
     <article class="product">
       <div class="product-art">◈</div>
       <div class="product-info">
@@ -380,228 +1025,387 @@ header{padding:12px 4%}
         <p>قیمت: پس از استعلام</p>
       </div>
     </article>
+
   </div>
 </section>
 
+
+<!-- مجله طلا -->
 <section class="section" id="article">
+
   <div class="section-head">
     <span class="kicker">مجله بازار طلا</span>
     <h2>دانش طلا؛ از مثقال تا پس‌انداز</h2>
     <p>راهنمای آشنایی با مفاهیم پایه بازار طلا برای تصمیم‌گیری آگاهانه‌تر.</p>
   </div>
+
   <article class="article">
+
     <div class="article-cover" role="img" aria-label="تصویر مفهومی سکه طلایی">
       <div class="coin">۷۵۰</div>
     </div>
+
     <div class="article-body">
+
       <span class="kicker">راهنمای آموزشی • مفاهیم پایه</span>
+
       <h2>مثقال، عیار و پس‌انداز طلا؛ قبل از خرید چه چیزهایی را بدانیم؟</h2>
-      <p>طلا فقط یک زیور یا کالای زینتی نیست؛ برای بسیاری از خانواده‌ها راهی برای نگهداری بخشی از ارزش دارایی نیز به شمار می‌رود. با این حال، شناخت واحدهای اندازه‌گیری، عیار، هزینه‌های خرید و اختلاف قیمت خریدوفروش برای تصمیم‌گیری ضروری است.</p>
+
+      <p>
+        طلا فقط یک زیور یا کالای زینتی نیست؛ برای بسیاری از خانواده‌ها
+        راهی برای نگهداری بخشی از ارزش دارایی نیز به شمار می‌رود.
+        با این حال، شناخت واحدهای اندازه‌گیری، عیار، هزینه‌های خرید
+        و اختلاف قیمت خریدوفروش برای تصمیم‌گیری ضروری است.
+      </p>
 
       <h3>مثقال طلا چیست؟</h3>
-      <p>در بازار سنتی ایران، مظنه معمولاً به قیمت یک مثقال طلای ۱۷ عیار اشاره دارد. مثقال صیرفی حدود ۴٫۶۰۸ گرم است. برای برآورد قیمت هر گرم طلای ۱۸ عیار از ضریب رایج ۴٫۳۳۱۸ استفاده می‌شود؛ با این حال هنگام معامله باید نرخ و مبنای اعلام‌شده توسط منبع قیمت را بررسی کرد.</p>
+
+      <p>
+        در بازار سنتی ایران، مظنه معمولاً به قیمت یک مثقال طلای
+        ۱۷ عیار اشاره دارد. مثقال صیرفی حدود ۴٫۶۰۸ گرم است.
+        برای برآورد قیمت هر گرم طلای ۱۸ عیار از ضریب رایج
+        ۴٫۳۳۱۸ استفاده می‌شود؛ با این حال هنگام معامله باید
+        نرخ و مبنای اعلام‌شده توسط منبع قیمت را بررسی کرد.
+      </p>
 
       <h3>عیار ۷۵۰ و ۷۴۰ چه تفاوتی دارند؟</h3>
-      <p>عدد عیار در این شیوه بیان، میزان خلوص را از هزار قسمت نشان می‌دهد. طلای ۷۵۰ تقریباً ۷۵ درصد طلای خالص دارد و طلای ۷۴۰ تقریباً ۷۴ درصد. بنابراین، با فرض وزن و شرایط یکسان، ارزش فلزی طلای ۷۴۰ متناسب با نسبت ۷۴۰ به ۷۵۰ محاسبه می‌شود.</p>
+
+      <p>
+        عدد عیار در این شیوه بیان، میزان خلوص را از هزار قسمت
+        نشان می‌دهد. طلای ۷۵۰ تقریباً ۷۵ درصد طلای خالص دارد
+        و طلای ۷۴۰ تقریباً ۷۴ درصد. بنابراین، با فرض وزن و
+        شرایط یکسان، ارزش فلزی طلای ۷۴۰ متناسب با نسبت
+        ۷۴۰ به ۷۵۰ محاسبه می‌شود.
+      </p>
 
       <h3>آیا طلا برای پس‌انداز مناسب است؟</h3>
-      <p>طلا می‌تواند یکی از گزینه‌های متنوع‌سازی پس‌انداز باشد، اما قیمت آن نوسان دارد و سود قطعی یا تضمین‌شده نیست. اجرت ساخت، اختلاف قیمت خرید و فروش، هزینه نگهداری، نقدشوندگی و نیاز شما به پول نقد باید پیش از تصمیم بررسی شوند. بهتر است با پول موردنیاز هزینه‌های ضروری یا بدهی‌های کوتاه‌مدت وارد معامله پرریسک نشوید.</p>
+
+      <p>
+        طلا می‌تواند یکی از گزینه‌های متنوع‌سازی پس‌انداز باشد،
+        اما قیمت آن نوسان دارد و سود قطعی یا تضمین‌شده نیست.
+        اجرت ساخت، اختلاف قیمت خرید و فروش، هزینه نگهداری،
+        نقدشوندگی و نیاز شما به پول نقد باید پیش از تصمیم بررسی شوند.
+      </p>
 
       <h3>پیش از خرید طلای نو چه نکاتی را بررسی کنیم؟</h3>
+
       <ul>
         <li>وزن، عیار و مشخصات دقیق کالا را روی فاکتور کنترل کنید.</li>
         <li>اجرت، سود، مالیات و سایر هزینه‌ها را جداگانه و شفاف بپرسید.</li>
         <li>شرایط تعویض، مرجوعی و قیمت بازخرید را پیش از خرید بدانید.</li>
         <li>از فروشنده معتبر و با فاکتور قابل پیگیری خرید کنید.</li>
       </ul>
-      <p class="disclosure">این مطلب آموزشی است و توصیه سرمایه‌گذاری یا تضمین بازدهی محسوب نمی‌شود.</p>
+
+      <p class="disclosure">
+        این مطلب آموزشی است و توصیه سرمایه‌گذاری یا تضمین بازدهی محسوب نمی‌شود.
+      </p>
+
     </div>
   </article>
 </section>
 
+
+<!-- درباره ما و ارتباط -->
 <section class="section" id="about">
+
   <div class="about">
+
     <div class="about-grid">
+
       <div>
         <h2>درباره بازار طلا</h2>
-        <p>بازار طلا با هدف فراهم‌کردن فضایی ساده و شفاف برای آشنایی با محصولات طلا، بررسی مفاهیم بازار و استفاده از ابزارهای محاسباتی ایجاد شده است. در این وب‌سایت تلاش می‌کنیم اطلاعات آموزشی و راه‌های ارتباطی را در کنار هم قرار دهیم تا مخاطب پیش از هر تصمیم، امکان بررسی بیشتری داشته باشد.</p>
-        <p>پری طوسی در زمینه معرفی و عرضه طلای نو فعالیت می‌کند و از طریق راه‌های ارتباطی درج‌شده پاسخ‌گوی پرسش‌های مربوط به محصولات و هماهنگی خرید حضوری است. مشخصات، موجودی، قیمت و شرایط هر کالا باید پیش از نهایی‌شدن خرید به‌صورت مستقیم استعلام و در فاکتور ثبت شود.</p>
+
+        <p>
+          بازار طلا با هدف فراهم‌کردن فضایی ساده و شفاف برای
+          آشنایی با محصولات طلا، بررسی مفاهیم بازار و استفاده
+          از ابزارهای محاسباتی ایجاد شده است. در این وب‌سایت
+          تلاش می‌کنیم اطلاعات آموزشی و راه‌های ارتباطی را
+          در کنار هم قرار دهیم تا مخاطب پیش از هر تصمیم،
+          امکان بررسی بیشتری داشته باشد.
+        </p>
+
+        <p>
+          پری طوسی در زمینه معرفی و عرضه طلای نو فعالیت می‌کند
+          و از طریق راه‌های ارتباطی درج‌شده پاسخ‌گوی پرسش‌های
+          مربوط به محصولات و هماهنگی خرید حضوری است.
+          مشخصات، موجودی، قیمت و شرایط هر کالا باید پیش از
+          نهایی‌شدن خرید به‌صورت مستقیم استعلام و در فاکتور ثبت شود.
+        </p>
 
         <h3>خرید حضوری</h3>
-        <p>برای هماهنگی مراجعه حضوری: پاساژ تیراژه. لطفاً پیش از مراجعه، از طریق تماس تلفنی درباره نشانی دقیق واحد، ساعت حضور و موجودی محصول هماهنگ کنید.</p>
-        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=پاساژ+تیراژه+تهران" target="_blank" rel="noopener">مشاهده موقعیت در نقشه</a>
-        <p class="disclosure">لینک نقشه، جست‌وجوی نام پاساژ را باز می‌کند؛ نشانی دقیق واحد فروش هنوز باید با فروشنده هماهنگ شود.</p>
+
+        <p>
+          برای هماهنگی مراجعه حضوری: پاساژ تیراژه.
+          لطفاً پیش از مراجعه، از طریق تماس تلفنی درباره
+          نشانی دقیق واحد، ساعت حضور و موجودی محصول هماهنگ کنید.
+        </p>
+
+        <a class="btn"
+           href="https://www.google.com/maps/search/?api=1&query=پاساژ+تیراژه+تهران"
+           target="_blank"
+           rel="noopener">
+          مشاهده موقعیت در نقشه
+        </a>
+
+        <p class="disclosure">
+          لینک نقشه، جست‌وجوی نام پاساژ را باز می‌کند؛
+          نشانی دقیق واحد فروش هنوز باید با فروشنده هماهنگ شود.
+        </p>
       </div>
 
+
       <div id="contact">
+
         <h2>ارتباط با پریسا طوسیانی</h2>
-        <p>برای استعلام محصولات طلای نو، دریافت اطلاعات بیشتر و هماهنگی خرید حضوری از راه‌های زیر پیام دهید یا تماس بگیرید.</p>
-        <p>شماره تماس: <a class="contact-number" href="tel:09389897609">09389897609</a></p>
+
+        <p>
+          برای استعلام محصولات طلای نو، دریافت اطلاعات بیشتر
+          و هماهنگی خرید حضوری از راه‌های زیر پیام دهید یا تماس بگیرید.
+        </p>
+
+        <p>
+          شماره تماس:
+          <a class="contact-number" href="tel:09389897609">09389897609</a>
+        </p>
 
         <div class="social-links">
-          <a href="https://www.instagram.com/tosee.gold/" target="_blank" rel="noopener">
+
+          <a href="https://www.instagram.com/tosee.gold/"
+             target="_blank" rel="noopener">
             <img src="https://cdn.simpleicons.org/instagram/E4405F" alt="اینستاگرام">
             اینستاگرام
           </a>
-          <a href="https://t.me/ToseeGOlD" target="_blank" rel="noopener">
+
+          <a href="https://t.me/ToseeGOlD"
+             target="_blank" rel="noopener">
             <img src="https://cdn.simpleicons.org/telegram/26A5E4" alt="تلگرام">
             تلگرام
           </a>
-          <a href="https://wa.me/989389897609" target="_blank" rel="noopener">
+
+          <a href="https://wa.me/989389897609"
+             target="_blank" rel="noopener">
             <img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="واتساپ">
             واتساپ
           </a>
-          <a href="https://ble.ir/akulisoulmeyou" target="_blank" rel="noopener">
+
+          <a href="https://ble.ir/akulisoulmeyou"
+             target="_blank" rel="noopener">
             <span class="bale-icon">ب</span>
             بله
           </a>
+
         </div>
 
-        <iframe class="map-frame" title="نقشه پاساژ تیراژه تهران" loading="lazy" src="https://www.google.com/maps?q=پاساژ%20تیراژه%20تهران&output=embed"></iframe>
+        <iframe
+          class="map-frame"
+          title="نقشه پاساژ تیراژه تهران"
+          loading="lazy"
+          src="https://www.google.com/maps?q=پاساژ%20تیراژه%20تهران&output=embed">
+        </iframe>
+
       </div>
+
     </div>
   </div>
 </section>
 
 </main>
 
+
+<!-- فوتر -->
 <footer>
- <div class="footer-contact">
-  <h3>ارتباط با ما</h3>
 
-  <p>
-    تلفن:
-    <a href="tel:09389897609" dir="ltr">09389897609</a>
-  </p>
+  <div class="footer-grid">
 
-  <p>
-    ایمیل:
-    <a href="mailto:parisatoosee@gmail.com">
-      parisatoosee@gmail.com
-    </a>
-  </p>
+    <div class="footer-contact">
+      <h3>بازار طلا</h3>
+
+      <p>
+        معرفی محصولات طلای نو، ابزارهای محاسباتی
+        و اطلاعات کاربردی بازار طلا.
+      </p>
+
+      <p>
+        تلفن:
+        <a href="tel:09389897609" dir="ltr">09389897609</a>
+      </p>
+
+      <p>
+        ایمیل:
+        <a href="mailto:parisatoosee@gmail.com">
+          parisatoosee@gmail.com
+        </a>
+      </p>
     </div>
+
+    <div>
+      <h3>دسترسی سریع</h3>
+      <a href="#prices">تابلو قیمت</a>
+      <a href="#calculators">ماشین‌حساب طلا</a>
+      <a href="#products">محصولات</a>
+      <a href="#article">مجله طلا</a>
+    </div>
+
     <div>
       <h3>ارتباط</h3>
       <a href="tel:09389897609">۰۹۳۸۹۸۹۷۶۰۹</a>
-      <a href="https://www.instagram.com/tosee.gold/" target="_blank" rel="noopener">اینستاگرام tosee.gold</a>
+      <a href="https://www.instagram.com/tosee.gold/" target="_blank" rel="noopener">
+        اینستاگرام tosee.gold
+      </a>
       <a href="#about">خرید حضوری در پاساژ تیراژه با هماهنگی</a>
     </div>
+
   </div>
-  <div class="copyright">© بازار طلا | محتوای آموزشی و ابزارهای این وب‌سایت جایگزین استعلام رسمی و فاکتور معامله نیستند.</div>
+
+  <div class="copyright">
+    © بازار طلا | محتوای آموزشی و ابزارهای این وب‌سایت
+    جایگزین استعلام رسمی و فاکتور معامله نیستند.
+  </div>
+
 </footer>
 
-<script>
-const fmt = n => Number(n).toLocaleString('fa-IR',{maximumFractionDigits:0}) + ' تومان';
-const num = id => Number(document.getElementById(id).value);
 
+<script>
+/* فرمت نمایش تومان */
+const fmt = n =>
+  Number(n).toLocaleString('fa-IR',{maximumFractionDigits:0}) + ' تومان';
+
+/* دریافت مقدار ورودی */
+const num = id =>
+  Number(document.getElementById(id).value);
+
+
+/* ساعت تهران */
 function updateClock(){
+
   document.getElementById('clock').textContent =
     new Intl.DateTimeFormat('fa-IR',{
       dateStyle:'medium',
       timeStyle:'short',
       timeZone:'Asia/Tehran'
     }).format(new Date());
+
 }
+
 updateClock();
 setInterval(updateClock,30000);
 
-// ارقام زیر صرفاً نمونه نمایشی هستند؛ تا زمان اتصال منبع معتبر، آن‌ها را قیمت زنده تلقی نکنید.
-const DEMO = {
-  gold18:7250000,
-  mesghal:31420000,
-  melt:7180000,
-  coin:84500000
-};
 
-function renderDemoBoard(){
-  document.getElementById('board18').textContent=fmt(DEMO.gold18);
-  document.getElementById('boardMesghal').textContent=fmt(DEMO.mesghal);
-  document.getElementById('boardMelt').textContent=fmt(DEMO.melt);
-  document.getElementById('boardCoin').textContent=fmt(DEMO.coin);
-  document.getElementById('board740').textContent=fmt(DEMO.gold18*740/750);
-  document.getElementById('priceStatus').textContent='نمونه؛ غیرزنده';
-}
-renderDemoBoard();
-
+/* تبدیل مظنه به گرم ۷۵۰ و ۷۴۰ */
 function calcMesghal(){
-  const m=num('mesghalInput');
-  if(!(m>0)){
+
+  const m = num('mesghalInput');
+
+  if(!(m > 0)){
     alert('لطفاً قیمت مظنه را وارد کنید.');
     return;
   }
-  const p750=m/4.3318;
-  const p740=p750*740/750;
-  document.getElementById('mesghal750').textContent=fmt(p750);
-  document.getElementById('mesghal740').textContent='قیمت هر گرم ۷۴۰: '+fmt(p740);
+
+  const p750 = m / 4.3318;
+  const p740 = p750 * 740 / 750;
+
+  document.getElementById('mesghal750').textContent = fmt(p750);
+
+  document.getElementById('mesghal740').textContent =
+    'قیمت هر گرم ۷۴۰: ' + fmt(p740);
+
 }
 
+
+/* تبدیل عیار */
 function convertPurity(){
-  const p=num('purityPrice');
-  const from=num('purityFrom');
-  if(!(p>0)){
+
+  const p = num('purityPrice');
+  const from = num('purityFrom');
+
+  if(!(p > 0)){
     alert('لطفاً قیمت هر گرم را وارد کنید.');
     return;
   }
-  const to=from===750?740:750;
-  const result=p*to/from;
-  document.getElementById('purityLabel').textContent='قیمت معادل هر گرم عیار '+to;
-  document.getElementById('purityResult').textContent=fmt(result);
+
+  const to = from === 750 ? 740 : 750;
+  const result = p * to / from;
+
+  document.getElementById('purityLabel').textContent =
+    'قیمت معادل هر گرم عیار ' + to;
+
+  document.getElementById('purityResult').textContent =
+    fmt(result);
+
 }
 
-function calcItem(){
-  const w=num('itemWeight');
-  const rate=num('itemRate');
-  const wage=num('wagePct');
-  const profit=num('profitPct');
-  const tax=num('taxPct');
-  const extras=num('extras')||0;
 
-  if(!(w>0&&rate>0)){
+/* محاسبه قیمت محصول */
+function calcItem(){
+
+  const w = num('itemWeight');
+  const rate = num('itemRate');
+  const wage = num('wagePct');
+  const profit = num('profitPct');
+  const tax = num('taxPct');
+  const extras = num('extras') || 0;
+
+  if(!(w > 0 && rate > 0)){
     alert('وزن و قیمت هر گرم را درست وارد کنید.');
     return;
   }
 
-  const gold=w*rate;
-  const wageValue=gold*wage/100;
-  const profitValue=(gold+wageValue)*profit/100;
-  const taxBase=wageValue+profitValue;
-  const taxValue=taxBase*tax/100;
-  const total=gold+wageValue+profitValue+taxValue+extras;
+  const gold = w * rate;
+  const wageValue = gold * wage / 100;
+  const profitValue = (gold + wageValue) * profit / 100;
+  const taxBase = wageValue + profitValue;
+  const taxValue = taxBase * tax / 100;
 
-  document.getElementById('itemTotal').textContent=fmt(total);
-  document.getElementById('itemBreakdown').textContent=
-    'اصل طلا: '+fmt(gold)+
-    ' | اجرت: '+fmt(wageValue)+
-    ' | سود: '+fmt(profitValue)+
-    ' | مالیات واردشده روی اجرت و سود: '+fmt(taxValue)+
-    ' | متعلقات: '+fmt(extras);
+  const total =
+    gold + wageValue + profitValue + taxValue + extras;
+
+  document.getElementById('itemTotal').textContent =
+    fmt(total);
+
+  document.getElementById('itemBreakdown').textContent =
+    'اصل طلا: ' + fmt(gold) +
+    ' | اجرت: ' + fmt(wageValue) +
+    ' | سود: ' + fmt(profitValue) +
+    ' | مالیات واردشده روی اجرت و سود: ' + fmt(taxValue) +
+    ' | متعلقات: ' + fmt(extras);
+
 }
 
-function calcProfit(){
-  const buy=num('buyAmount');
-  const sell=num('sellAmount');
-  const costs=num('tradeCosts')||0;
 
-  if(!(buy>0&&sell>=0)){
+/* محاسبه سود و زیان معامله */
+function calcProfit(){
+
+  const buy = num('buyAmount');
+  const sell = num('sellAmount');
+  const costs = num('tradeCosts') || 0;
+
+  if(!(buy > 0 && sell >= 0)){
     alert('مبلغ خرید و فروش را وارد کنید.');
     return;
   }
 
-  const net=sell-buy-costs;
-  const box=document.getElementById('profitBox');
-  box.classList.toggle('negative',net<0);
+  const net = sell - buy - costs;
 
-  document.getElementById('profitResult').textContent=
-    (net>=0?'سود خالص: ':'زیان خالص: ')+fmt(Math.abs(net));
+  const box = document.getElementById('profitBox');
+  box.classList.toggle('negative',net < 0);
 
-  const pct=buy?net/buy*100:0;
-  document.getElementById('profitDetails').textContent=
-    'درصد بازده نسبت به مبلغ خرید: '+
-    pct.toLocaleString('fa-IR',{maximumFractionDigits:2})+
-    '٪ | هزینه‌های لحاظ‌شده: '+fmt(costs);
+  document.getElementById('profitResult').textContent =
+    (net >= 0 ? 'سود خالص: ' : 'زیان خالص: ') +
+    fmt(Math.abs(net));
+
+  const pct = buy ? net / buy * 100 : 0;
+
+  document.getElementById('profitDetails').textContent =
+    'درصد بازده نسبت به مبلغ خرید: ' +
+    pct.toLocaleString('fa-IR',{maximumFractionDigits:2}) +
+    '٪ | هزینه‌های لحاظ‌شده: ' + fmt(costs);
+
 }
 </script>
+
+
+<!-- بارگذاری ویجت TGJU -->
+<script src="https://api.tgju.org/v1/widget/v2" defer></script>
 
 </body>
 </html>
